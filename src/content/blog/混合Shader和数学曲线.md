@@ -3,7 +3,31 @@ title: "当你尝试混合 Shader 和数学曲线"
 description: "上期我们已经学会了 Shader 的基本概念和基础语法，并且实现了溶解效果。现在你已经学会了 1+1 ，现在我们就可以来学 微积分 解方程啦！这期将会展现 Shader 的更加深入的内容！"
 pubDate: "2024-02-24"
 tags: ["游戏开发", "tag-hVFkc"]
-heroImage: "../../assets/images/图形学，你可以尝试编写更复杂的代码来生成更复杂的数学模型。u、v 对应平面上的 x、y 坐标，t 代表时间——没错这个球会随时间波动
+heroImage: "../../assets/images/mos-design-37ivkW7KC38-unsplash.jpg"
+---
+
+# 前言
+
+上期我们已经学会了 Shader 的基本概念和基础语法，并且实现了溶解效果。现在你已经学会了 1+1 ，现在我们就可以来学 微积分 解方程啦！这期将会展现 Shader 的更加深入的内容！
+
+# 正片
+
+需要用到的数学曲线之一：
+
+```
+float3 Sphere(float u, float v, float t)
+{
+    float r = 0.9 + 0.1 * sin(PI * (12.0 * u + 8.0 * v + t));
+    float s = r * cos(0.5 * PI * v);
+    float3 p;
+    p.x = s * sin(PI * u);
+    p.y = r * sin(0.5 * PI * v);
+    p.z = s * cos(PI * u);
+    return p;
+}
+```
+
+这个函数用于生成3D球体，且带有斜体的波动效果，如果你精通数学/图形学，你可以尝试编写更复杂的代码来生成更复杂的数学模型。u、v 对应平面上的 x、y 坐标，t 代表时间——没错这个球会随时间波动
 
 ## 我们需要什么效果
 
