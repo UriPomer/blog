@@ -1,4 +1,5 @@
 ---
+slug: "jie-jue-powershell-7-ji-cheng-conda-bao-cuo-conda-usage-conda-scriptpy"
 title: "解决 Powershell 7 集成 Conda 报错：conda usage: conda-script.py..."
 description: "\\[{\"source\":{\"position\":6,\"lines\":\\[\"#endregion"
 pubDate: "2025-02-09"

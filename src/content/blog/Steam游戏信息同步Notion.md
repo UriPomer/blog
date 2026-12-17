@@ -1,4 +1,5 @@
 ---
+slug: "steamyou-xi-xin-xi-tong-bu-notionshu-ju-ku-jiao-ben"
 title: "Steam游戏信息同步Notion数据库脚本"
 description: "我有管理游戏库的习惯，感觉特别需要一个自动同步脚本到这个网站："
 pubDate: "2025-02-11"

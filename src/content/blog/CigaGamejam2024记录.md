@@ -1,4 +1,5 @@
 ---
+slug: "f7efb6d4-1460-44d6-89e6-8a1e8c6cb4c8"
 title: "记录Ciga Gamejam 2024"
 description: "这是我第一次参加Ciga这样的线下gamejam，入场过程有一些曲折。"
 pubDate: "2024-07-10"

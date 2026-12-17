@@ -1,4 +1,5 @@
 ---
+slug: "wei-ming-ming-wen-zhang"
 title: "Unity Compute Shader光线追踪记录"
 description: "GitHub 链接：HTTPS://GitHub.com/UriPomer/Unity-Path-Tracing"
 pubDate: "2025-07-19"

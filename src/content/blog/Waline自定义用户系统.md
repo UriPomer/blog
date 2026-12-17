@@ -1,4 +1,5 @@
 ---
+slug: "waline-custum-user"
 title: "Waline 尝试自定义用户系统折腾记录"
 description: "最近正在研究夸父的评论系统。国庆之后有过一段调研，当时了解到了 Waline ，但现在已经忘光，所以从零开始继续学习 Waline 的用法。写这篇文章是因为捣鼓 Waline 的时候遇到了太多困难，发一篇牢骚（谁叫自己造轮子太困难了呢。"
 pubDate: "2024-01-05"

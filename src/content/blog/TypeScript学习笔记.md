@@ -1,4 +1,5 @@
 ---
+slug: "typescript-learn"
 title: "TypeScript 学习笔记"
 description: "在 TypeScript 的学习过程中，我发现这个语言有点抽象，团队成员那边已经给出了基础部分的学习笔记，我这边就记录一下学习过程中遇到的难点。"
 pubDate: "2024-01-09"

@@ -1,4 +1,5 @@
 ---
+slug: "bruneton-yu-ji-suan-da-qi-xuan-ran-unityban-dai-ma-yue-du-yu-yuan-li-li-jie-3"
 title: "Bruneton 预计算大气渲染#3 —— MultipleScattering"
 description: "**辐照度**（Irradiance）E 定义为从**半球**内各方向入射到点 P 上、乘以入射角余弦并对立体角积分后的辐射度"
 pubDate: "2025-05-05"

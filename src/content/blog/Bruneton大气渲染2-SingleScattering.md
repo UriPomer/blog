@@ -1,4 +1,5 @@
 ---
+slug: "bruneton-yu-ji-suan-da-qi-xuan-ran-unityban-dai-ma-yue-du-yu-yuan-li-li-jie-2"
 title: "Bruneton 预计算大气渲染#2 —— SingleScattering"
 description: "这一步会用到大气渲染#1中计算得到的透射度材质，然后计算直接辐照，来自太阳的直接光经过大气传输到达地面的能量。"
 pubDate: "2025-05-04"

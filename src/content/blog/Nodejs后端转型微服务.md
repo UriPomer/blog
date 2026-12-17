@@ -1,4 +1,5 @@
 ---
+slug: "nodejs-miroservice-theory"
 title: "Nodejs 后端框架如何转型微服务（理论期）"
 description: "单体应用就是将应用程序的所有功能都打包成一个独立的单元，最终以一个 WAR 包或 JAR 包存在，没有外部的任何依赖，里面包含 DAO、Service、UI 等所有的逻辑。单体应用有以下优点:"
 pubDate: "2024-01-03"

@@ -1,4 +1,5 @@
 ---
+slug: "unity-performance-optimization"
 title: "Unity性能优化"
 description: "1. **合批** **为啥要合批？ 批量渲染是通过减少CPU向GPU发送渲染命令（DrawCall）的次数，以及减少GPU切换渲染状态的次数，尽量让GPU一次多做一些事情，来提升逻辑线和渲染线的整体效率。** 1. **离线合批（Offline Batch） 离线合批就是在游戏运行前，先用工具把相关资源做合批处理，以减轻引擎实时合批的负担。 适合离线合批的是静态模型和场景物件。如场景地表装饰面："
 pubDate: "2024-01-13"

@@ -1,4 +1,5 @@
 ---
+slug: "clash-parser"
 title: "尝试clash自定义规则直连steam下载、bing、xbox"
 description: "我喜欢放假时日常和朋友用 discord 打语音，这就需要我一直开着代理。"
 pubDate: "2024-01-14"

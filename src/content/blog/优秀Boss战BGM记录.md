@@ -1,4 +1,5 @@
 ---
+slug: "b59a0db8-d441-49e4-9ba0-149f444fb872"
 title: "记录优秀的Boss战BGM"
 description: "**https://audiostock.jp/bgm?audio\\_search%5Bkeywords%5D=%E7%B5%B6%E6%9C%9B%E3%81%AB%E6%8A%97%E3%81%86%E5%B0%8F%E3%81%95%E3%81%AA%E5%B8%8C%E6%9C%9B%E3%81%AE%E7%89%A9%E8%AA%9E&audio\\_search%5Baudio\\_cat"
 pubDate: "2024-04-28"

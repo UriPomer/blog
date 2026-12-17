@@ -1,4 +1,5 @@
 ---
+slug: "bruneton-yu-ji-suan-da-qi-xuan-ran-end------cai-zhi-shi-yong-yu-xuan-ran"
 title: "Bruneton 预计算大气渲染#End —— 材质使用与渲染"
 description: "p1,p2,p3是三种不同情况下的视线点，只有p3会形成遮挡"
 pubDate: "2025-05-18"

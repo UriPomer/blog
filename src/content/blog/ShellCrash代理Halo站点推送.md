@@ -1,4 +1,5 @@
 ---
+slug: "shi-yong-shellcrash-dai-li-1panel-halo-gu-ge-zhan-dian-tui-song"
 title: "使用 ShellCrash 代理 1Panel Halo 谷歌站点推送"
 description: "之前一直没搞懂这个站点推送工具是怎么用的，偶尔一次瞎搞搞成功了就不想再动了。后来换过一次域名，换了几次云服务器，由于代理工具忘记怎么弄了，而且站点收录的 token 什么的也发生了变动，一直懒得弄。直到我发现先前的一篇关于 clash steam 直连的文章还有人看，竟然还留了评论（不过之后删掉了），这才发现站点推送的重要性，这是实打实地能被搜索引擎搜到的。"
 pubDate: "2025-02-10"

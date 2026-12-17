@@ -1,4 +1,5 @@
 ---
+slug: "7ce6b6d5-f7e0-4545-a951-f07813111ba7"
 title: "鉴赏 Compute Shader #1"
 description: "您更新了 9 分钟前 • 评论 • 被浏览 仅您自己"
 pubDate: "2024-04-17"

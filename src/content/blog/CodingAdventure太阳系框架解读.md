@@ -1,4 +1,5 @@
 ---
+slug: "coding-adventure-solar-system-jie-du"
 title: "Coding Adventure-Solar System 框架及大气渲染解读"
 description: "\\[{\"source\":{\"position\":3,\"lines\":\\[\"float dir = float2(x,y);"
 pubDate: "2025-02-08"

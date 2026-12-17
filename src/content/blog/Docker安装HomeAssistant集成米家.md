@@ -1,4 +1,5 @@
 ---
+slug: "de6737ca-f558-4c4d-80bc-e6aba917e590"
 title: "云服务器 Docker 安装 HomeAssistant 集成米家到Homekit"
 description: "我购买的是腾讯云的轻量云服务器，上面自己装了国产运维面板 1Panel，docker 环境都配置好了。"
 pubDate: "2024-01-15"

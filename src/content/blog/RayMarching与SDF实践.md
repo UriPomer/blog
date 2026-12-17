@@ -1,4 +1,5 @@
 ---
+slug: "ray-marching-shi-jian"
 title: "Ray Marching + SDF实践"
 description: "Article about Ray Marching + SDF实践"
 pubDate: "2025-05-22"
