@@ -62,7 +62,7 @@ const imageList = Object.entries(images).map(([path, mod]) => {
       {imageList.length === 0 && <p>暂无图片。将图片放入 src/assets/gallery/ 即可自动展示。</p>}
       <div class="gallery">
         {imageList.map((item) => (
-          <a href={`/_astro/${item.filename}`} target="_blank">
+          <a href={item.image.src} target="_blank">
             <figure>
               <Image
                 src={item.image}
